@@ -1,0 +1,2 @@
+<?php
+return ['title' => 'Punto de venta', 'subtitle' => 'Registro de ventas y conceptos vendidos', 'table' => 'ventas', 'fields' => [['name' => 'folio', 'label' => 'Folio', 'type' => 'text', 'required' => true], ['name' => 'cliente', 'label' => 'Cliente', 'type' => 'text', 'required' => false], ['name' => 'producto', 'label' => 'Producto', 'type' => 'text', 'required' => true], ['name' => 'cantidad', 'label' => 'Cantidad', 'type' => 'number', 'required' => true], ['name' => 'total', 'label' => 'Total', 'type' => 'number', 'required' => true]], 'is_landing' => false];

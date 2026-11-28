@@ -1,0 +1,2 @@
+<?php
+return ['title' => 'Control de ventas', 'subtitle' => 'Seguimiento de operaciones comerciales', 'table' => 'operaciones', 'fields' => [['name' => 'folio', 'label' => 'Folio', 'type' => 'text', 'required' => true], ['name' => 'vendedor', 'label' => 'Vendedor', 'type' => 'text', 'required' => true], ['name' => 'cliente', 'label' => 'Cliente', 'type' => 'text', 'required' => true], ['name' => 'fecha', 'label' => 'Fecha', 'type' => 'date', 'required' => true], ['name' => 'importe', 'label' => 'Importe', 'type' => 'number', 'required' => true]], 'is_landing' => false];

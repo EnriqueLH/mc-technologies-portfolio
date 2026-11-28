@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS mc_technologies_12_ecommerce CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE mc_technologies_12_ecommerce;
+CREATE TABLE IF NOT EXISTS `pedidos` (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  `pedido` VARCHAR(255) NOT NULL,
+  `cliente` VARCHAR(255) NOT NULL,
+  `producto` VARCHAR(255) NOT NULL,
+  `total` DECIMAL(12,2) NOT NULL,
+  `estado` VARCHAR(255) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
